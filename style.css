@@ -128,18 +128,19 @@ footer {
 /* Footer Styling */
 footer {
   background-color: var(--green);
-  color: var(--light-green);
-  padding: 60px 8% 20px;
+  color: var(--light-green); 
+  padding-top: 1px;
+  padding-bottom: 1px;
 }
 /* Founder Sytling*/
 .ampinstruct {
-  --textColor: #ffe080;
+  --textColor: #dbab1b;
 }
 .chemtuition {
   --textColor: #285943;
 }
 .formforge {
-  --textColor: #49b6f5;
+  --textColor: #0e76b2;
 }
 .programmingdev {
   --textColor: #6F5A8E;
